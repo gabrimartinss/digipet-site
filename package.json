@@ -1,6 +1,6 @@
 {
   "name": "digipet-site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,9 +9,6 @@
     "preview": "vite preview --host 127.0.0.1 --port 5176 --strictPort"
   },
   "dependencies": {
-    "@fontsource-variable/onest": "6.0.1",
-    "@fontsource-variable/pixelify-sans": "6.0.0",
-    "lucide-react": "0.545.0",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
