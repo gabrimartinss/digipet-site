@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type PointerEvent } from "react";
 import front from "../assets/giromon-front.webp";
 import side from "../assets/giromon-side.webp";
 import logo from "../assets/logo-agumon.webp";
-import { KOFI_URL, SECTIONS } from "../content";
+import { SECTIONS, SUPPORT_URL } from "../content";
 import type { Partner } from "./partner";
 import { PixelIcon } from "./ui";
 
@@ -166,9 +166,9 @@ export function Taskbar({ partner }: { partner: Partner }) {
                 {label}
               </a>
             ))}
-            <a href={KOFI_URL} target="_blank" rel="noopener noreferrer">
+            <a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
               <span><PixelIcon name="heart" /></span>
-              Ko-fi
+              Support
             </a>
           </nav>
         )}

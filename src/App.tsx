@@ -9,7 +9,7 @@ import { NewGame } from "./components/NewGame";
 import { usePartner, type Partner } from "./components/partner";
 import { Taskbar } from "./components/Taskbar";
 import { Bar, PixelIcon, Window } from "./components/ui";
-import { DISCLAIMER, KOFI_URL, NEWS, PRINTS, RELEASE, SECTIONS, TRAILER_URL, type Print } from "./content";
+import { DISCLAIMER, NEWS, PRINTS, RELEASE, SECTIONS, SUPPORT_URL, TRAILER_URL, type Print } from "./content";
 
 function Screenshot({ print, onOpen }: { print: Print; onOpen: (print: Print) => void }) {
   return (
@@ -127,8 +127,8 @@ export default function App() {
               <PartnerWindow partner={partner} />
               <Window title="Support" className="support">
                 <PixelIcon name="heart" scale={5} />
-                <p>Enjoying DigiPet? You can leave a donation on Ko-fi. It is optional and unlocks nothing.</p>
-                <a className="btn" href={KOFI_URL} target="_blank" rel="noopener noreferrer">Ko-fi page</a>
+                <p>Enjoying DigiPet? Join the Tamer Club on Catarse. Monthly supporters get new versions sooner and a chat with the developer.</p>
+                <a className="btn" href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">See the plans</a>
               </Window>
               <ul className="badges" aria-label="About this project">
                 <li className="badge-godot">Made with Godot</li>

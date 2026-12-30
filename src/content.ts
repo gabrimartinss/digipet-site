@@ -4,7 +4,7 @@ import skills from "./assets/prints/skills.webp";
 import stats from "./assets/prints/stats.webp";
 import victory from "./assets/prints/victory.webp";
 
-export const KOFI_URL = "https://ko-fi.com/digipet";
+export const SUPPORT_URL = "https://www.catarse.com.br/digipet_digimon/subscribe/plans";
 export const TRAILER_URL = "./media/digipet-trailer.mp4";
 
 export const RELEASE = {
@@ -36,12 +36,12 @@ export const NEWS = [
   `Version ${release.version} is out now`,
   "63 Digimon to raise",
   "22 places to explore",
-  "31 achievements to unlock",
+  "39 achievements to unlock",
   "A Giromon is loose on this page. It gets hungry, so keep an eye on it",
 ];
 
 export const DISCLAIMER = [
   "This is a non-profit fan project.",
-  "The game is free and always will be. Donations are optional and unlock nothing.",
+  "The game is free and always will be. Supporting it is optional.",
   "All rights belong to their respective owners.",
 ];
