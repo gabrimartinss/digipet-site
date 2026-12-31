@@ -168,7 +168,7 @@ export function Taskbar({ partner }: { partner: Partner }) {
             ))}
             <a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">
               <span><PixelIcon name="heart" /></span>
-              Support
+              Ko-fi
             </a>
           </nav>
         )}

@@ -4,7 +4,7 @@ import skills from "./assets/prints/skills.webp";
 import stats from "./assets/prints/stats.webp";
 import victory from "./assets/prints/victory.webp";
 
-export const SUPPORT_URL = "https://www.catarse.com.br/digipet_digimon/subscribe/plans";
+export const SUPPORT_URL = "https://ko-fi.com/digipet";
 export const TRAILER_URL = "./media/digipet-trailer.mp4";
 
 export const RELEASE = {
@@ -42,6 +42,6 @@ export const NEWS = [
 
 export const DISCLAIMER = [
   "This is a non-profit fan project.",
-  "The game is free and always will be. Supporting it is optional.",
+  "The game is free and always will be. Donations are optional and unlock nothing.",
   "All rights belong to their respective owners.",
 ];
