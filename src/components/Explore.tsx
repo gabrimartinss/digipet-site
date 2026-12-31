@@ -45,7 +45,7 @@ export function FileCity() {
   const place = PLACES[index];
 
   return (
-    <Window id="city" title="File City" note="Residents 4 / 46">
+    <Window id="city" title="File City" note="Residents 3 / 44">
       <p className="lead">
         This is the town on your first day: dark, boarded up and almost empty. Win over Digimon across the island and they
         move in, reopen the buildings and bring File City back to life.
